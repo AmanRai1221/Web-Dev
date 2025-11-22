@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Multicolor</title>
+    <style>
+
+        /* Change color with help of CSS variables */
+        :root{
+            --primary-color:#ad5afacc;
+            --text-color:white;
+            --secondry-color:#e3cff5cc;
+        }
+        body{
+            background-color: var(--secondry-color);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        nav{
+            background-color: var(--primary-color);
+            padding: 12px 0;
+        }
+        ul li{
+            list-style: none;   /*For hide list*/
+            display: inline;
+            padding: 23px;
+            font-weight: bolder;
+            
+        }
+        ul li a{
+            color: var(--text-color);
+            text-decoration: none;  /*Remove Underline*/
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Service</a></li>
+                <li><a href="/">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

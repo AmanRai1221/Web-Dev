@@ -1,0 +1,128 @@
+.logo{
+    width: 40px;
+    height: 23px;
+    /* background-color: blue; */
+}
+.logo img{
+    width: 164px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.right ul{
+    display: flex;
+    gap: 34px;
+}
+.right ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.first{
+    display: flex;
+    /* background-color: aquamarine; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+    margin: 70px;
+    font-family: sans-serif;
+}
+.first span{
+    font-size: 30px;
+}
+section span img{
+    width: 75px;
+    margin: -4px 0px
+}
+.first p{
+    font-size: 18px;
+    width: 44vw;
+    text-align: center;
+}
+.btn{
+    background: #00b6d1;
+    color: white;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 12px 0;
+}
+.btn a{
+    text-decoration: none;
+    color: white;
+}
+.green{
+    background: #5cb85c;
+    /* color: white;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer; */
+}
+
+.flex{
+    display: flex;
+}
+.small{
+    font-size: 12px;
+}
+.second{
+    /* max-width: 60vw; */
+    margin: auto;
+    background: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.item{
+    padding: 23px;
+    background: #d4d7db;
+    border-radius: 12px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* max-width: 60vw; */
+    text-align: center;
+}
+.item-lang{
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 35px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 22px;
+}
+.download:nth-child(2){
+    font-size: 23px;
+}
+.download{
+    display: flex;
+    gap: 5px;
+    font-family: sans-serif;
+    align-items: center;
+    margin-bottom: 40px;
+    margin-right: 500px;
+}
+.download img{
+    padding: 0px 12px;
+    margin: auto;
+    width: 35px;
+}
+h4{
+    font-size: smaller;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 1145px) {
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}

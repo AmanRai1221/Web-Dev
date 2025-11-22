@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Float & Clear</title>
+    <style>
+        .cards{
+            border: 2px solid black;
+            display: flow-root;     
+        }
+        img{
+            float: right;
+        }
+        .card{
+            border: 2px solid red;
+        }
+        .card:nth-child(3){
+            background-color: aqua;
+            clear: both;   /* for clear right & left spaces */
+        }
+    </style>
+</head>
+<body>
+    <div class="cards">
+        <img src="https://static.wixstatic.com/media/21f8b1_41706a8d11d94b64acee333f0ff75908~mv2.jpg/v1/fill/w_632,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/21f8b1_41706a8d11d94b64acee333f0ff75908~mv2.jpg" alt="" width="230px">
+        <div class="card">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, magnam ullam porro sint quos suscipit provident amet necessitatibus sunt quidem earum maxime eveniet eaque non laborum error placeat optio fugiat doloribus qui autem corporis!</p>
+        </div>
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint ducimus, soluta eligendi numquam eos molestias aperiam dicta iste beatae omnis aliquid ex voluptatem quibusdam iusto porro. Provident recusandae placeat ipsam obcaecati illo? Error, illum? Sequi nam facilis adipisci officiis tempore assumenda pariatur voluptatum nobis ullam eligendi excepturi, ea corrupti soluta quo, magnam, et non beatae ut. Ea nihil minus mollitia sed, recusandae magni ad. Necessitatibus dolorem optio accusantium eius quod vel? Et ab repellat facilis incidunt provident tempora modi perferendis velit temporibus perspiciatis! Error iusto optio minima itaque exercitationem! Rem, veritatis nostrum? Tenetur tempore adipisci quis quibusdam incidunt ullam harum temporibus accusantium voluptates dolores vel id, rem totam. Mollitia ea saepe animi blanditiis velit repellendus iure quis maxime eveniet cum facilis dolores in tempore, nostrum commodi explicabo totam libero! Eos, placeat? Aliquam sint veritatis quam quisquam adipisci natus, consequatur consectetur enim culpa dolore at a obcaecati atque. Adipisci inventore quis magni soluta nulla reiciendis aspernatur fuga quidem sunt minima? Unde tenetur libero expedita quae corporis quasi aut sit incidunt, earum quo, ex soluta dolores officia aliquam iusto voluptates obcaecati sapiente aperiam laboriosam eum atque ipsam fugiat? Tenetur in aperiam, quas necessitatibus minima rerum facere odit, delectus quam aliquid nulla veritatis eaque sequi excepturi at mollitia similique, quis illum numquam accusantium aspernatur molestias. Beatae, quibusdam dolor autem tempora eos iusto temporibus consequatur dolore, repellendus voluptatibus fuga nam nostrum! Ex quo nisi aliquid, ab, nesciunt suscipit aperiam vel consequuntur dolore voluptatem natus, iure at recusandae atque. Commodi, quibusdam similique ipsa quidem magni quasi facere quas dolore dignissimos id blanditiis perferendis! Impedit neque, aperiam quo dicta iure sequi dolorem provident fugit libero dolores accusamus laudantium totam cum fugiat eos, molestias corrupti optio consequatur unde deserunt blanditiis tempora eius? Aspernatur, illo nulla nobis dicta deleniti vitae sit optio minus, maxime voluptatum corrupti pariatur quibusdam quasi vero eius perferendis quis id minima eum vel! Ratione, fuga quidem explicabo consequatur perspiciatis maiores quo qui veritatis earum labore eveniet minus voluptates non ea quod voluptas a dolorum rerum quam praesentium adipisci.</div>
+        <div class="card">Card 3</div>
+    </div>
+</body>
+</html>

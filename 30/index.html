@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS object fit & Position</title>
+    <style>
+        .container {
+            height: 488px;
+            width: 466px;
+            border: 2px solid black;
+            /* background-color: azure; */
+            /* background-size: 100% 100%; Full img in Container */
+            background-repeat: no-repeat;  /*No Repeat of img in container*/
+            background-size: cover;
+            background-position: center center;
+            background-image:url("Nature.jpeg");
+        }
+        img{
+            width: 466px;
+            height: 488px;
+            object-fit: cover;
+            /* object-fit: contain; Full img in Container */
+            /* object-position: top right; */
+
+            /* Filter Tag
+            filter: blur(5px);
+            filter: brightness(0.4);
+            filter: contrast(200%);
+            filter: drop-shadow(16px 16px 20px blue);
+            filter: grayscale(50%);
+            filter: hue-rotate(90deg);
+            filter: invert(75%);
+            filter: opacity(25%);
+            filter: saturate(30%);
+            filter: sepia(60%); */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- <img src="Nature.jpeg"> -->
+    </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        /* .box:first-child{
+            background-color: red;
+        }
+        .box::first-line{
+            color: yellow;
+        } */
+
+        .boxes::before{
+            content: "I am a good Boy";
+            color: blue;
+        }
+        .boxes::after{
+            content:"This course is good";
+            color: red;
+        }
+
+        /* for select text in page */
+        ::selection{
+            color: aqua;
+            background-color: black;
+        }
+        .box::first-letter{
+            color: peru;
+            font-size: 24px;
+        }
+        input::placeholder{
+            color: blue;   
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet eos at perspiciatis distinctio dolore ea commodi porro, aspernatur adipisci, tempore error numquam? Tempore omnis illo corporis eveniet voluptate voluptatum illum alias ullam, odio assumenda adipisci architecto nesciunt consequatur explicabo dolore.</div>
+        <div class="box">Hey i am a Box</div>
+        <div class="box">Hey i am a Box</div>
+        <input type="text" placeholder="Type your text here">
+    </div>
+</body>
+</html>
